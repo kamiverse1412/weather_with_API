@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="png" href="img/icon.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Weather App</title>
+</head>
+
+<body>
+    <div class="mainpage ">
+        <div class="col">
+            <img alt="logo" src="cloud-light-rain-regular-24.png" class="logo">
+            <div class="icons">
+                <a href="search.html"><img src="search-regular-24.png"></a>
+                <a href="index.html"><img src="current-location-regular-24.png" class="not"></a>
+                <a href="world.html"><img src="world-regular-24 (1).png"></a>
+            </div>
+        </div>
+        <div class="mainone">
+            <div class="row1">
+                <div class="username">
+                    <img src="user-regular-24.png">
+                    <p style="font-size: x-large;">Hello,<span class="usernamee">Someone</span></p>
+                </div>
+                <input placeholder="search anything">
+            </div>
+            <div class="row2">
+                <div class="weather-icon-css">
+                    <img class="weather-icon" src="mist.png" />
+                    <div class="aaa">
+                        <div class="weather-description">
+                            <div class="weather-details">
+                                <div class="weather-main" id="weather-main">Sunnyy</div>
+                                <div class="h-f">
+                                    <div class="show-humidity">&nbsp;&nbsp;H: <span id="humidity">60</span></div>
+                                    ||
+                                    <div class="show-humidity">
+                                        F: <span id="feels-like">60</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <img src="71d2ec5b5074a9b59922dc8b7362592e.jpg"
+                        style="width: 400px;height: 380px;border-radius: 30px;">
+                </div>
+            </div>
+            <div class="row3">
+                <div class="row4">
+                    <h1>How's the<br> temperature today?</h1>
+                    <div class="many">
+                        <img src="rain.png">
+                        <img src="sun.png">
+                        <img src="cloud.png">
+                    </div>
+                </div>
+                <div class="smth">
+                    <img src="70e89cf310734a4d80b3d5c67dbcb2de.jpg" class="random">
+                </div>
+
+            </div>
+        </div>
+        <div class="side">
+            <div class="row5">
+                <div class="weather-main" id="weather-main" style="font-size: 30px;">Sunnyyy</div>
+                <h1>
+                    <div class="show-metric" id="metric">0°</div>
+                </h1>
+
+            </div>
+            <hr>
+            <img class="weather-icon" src="mist.png" class="just" />
+            <div class="box7">
+                <!-- <p>Taraz</p> -->
+                <div class="city-name">
+                    <i class="fa-solid fa-map-pin"></i>
+                    <h1 id="city-name">city</h1>
+                </div>
+            </div>
+            <h1 style="font-size: large;">Weather&nbsp;Prediction</h1>
+            <div class="boxsm">
+                <div class="boxxs">
+                    <img src="Screenshot 2025-03-06 at 19.24.10.png">
+                </div>
+                <div class="boxxs">
+                    <img src="Screenshot 2025-03-06 at 19.25.29.png">
+                </div>
+                <div class="boxxs">
+                    <img src="Screenshot 2025-03-06 at 19.26.46.png">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- sign innnnn -->
+
+    <div class="container">
+        <form class="form">
+            <p class="title">Register </p>
+            <p class="msg">Signup now and get full access to our app. </p>
+            <div class="flex">
+                <label>
+                    <input placeholder="" type="text" class="firstname" style="width: 310px;">
+                    <span>Firstname</span>
+                </label>
+
+                <!-- <label>
+                    <input required="" placeholder="" type="text" class="input">
+                    <span>Lastname</span>
+                </label> -->
+            </div>
+
+            <label>
+                <input placeholder="" type="email" class="input">
+                <span>Email</span>
+            </label>
+
+            <label>
+                <input placeholder="" type="password" class="input">
+                <span>Password</span>
+            </label>
+            <label>
+                <input placeholder="" type="password" class="input">
+                <span>Confirm password</span>
+            </label>
+            <button class="submit" style="width: 310px;"><a href="index.html"
+                    style="text-decoration: none;color: white;">Submit</a></button>
+
+        </form>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
